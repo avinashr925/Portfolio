@@ -1,5 +1,7 @@
 # Avinash Gumma — Personal Portfolio
 
+**Live Portfolio:** [https://avinashgumma.vercel.app](https://avinashgumma.vercel.app)
+
 Personal engineering portfolio for **Avinash Gumma** (B.Tech CSE, IIT Patna, 2024–2028), built with Next.js 16 (App Router), React 19, TypeScript, and Tailwind CSS v4.
 
 ## Stack

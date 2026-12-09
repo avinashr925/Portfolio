@@ -8,7 +8,7 @@ Everything below is intentionally left out of the live site copy or marked pendi
   - Until then, the **Resume** CTA safely routes to `/recruiter` (the printable one-page summary).
 
 ## 2. Production Domain & Environment Variables
-- [ ] Set `NEXT_PUBLIC_SITE_URL` in your deployment environment (e.g. `https://avinashgumma.dev`) and optionally `profile.meta.url` in `src/config/profile.ts` for canonical URLs, `sitemap.xml`, and `robots.txt`.
+- [ ] Set `NEXT_PUBLIC_SITE_URL=https://avinashgumma.vercel.app` in your Vercel deployment environment (and optionally `profile.meta.url` in `src/config/profile.ts`) for canonical URLs, `sitemap.xml`, and `robots.txt`.
 - [ ] (Optional) Configure `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` for distributed serverless rate limiting on `/api/contact`.
 - [ ] (Optional) Configure `CONTACT_WEBHOOK_URL` to forward contact form submissions to Slack/Discord/Resend, and `GITHUB_TOKEN` to raise GitHub API rate limits.
 
